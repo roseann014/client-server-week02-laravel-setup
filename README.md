@@ -117,3 +117,9 @@ http://127.0.0.1:8000
 **Course:** Bachelor of Science in Information Technology (BSIT)
 
 **Subject:** Client-Server Technologies
+
+## Requirements
+
+- PHP 8.2+
+- Composer
+- Laravel 12
